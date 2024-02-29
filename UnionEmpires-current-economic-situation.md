@@ -1,0 +1,1 @@
+UnionEmpire has a great economical situation at the moment, without 1 member being online we can make up to 2.5m an hour.
