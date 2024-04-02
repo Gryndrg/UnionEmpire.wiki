@@ -9,5 +9,5 @@ The Chinese invasions were the most chaotic invasion that they had attempted to 
 
 The Russian invasions on UCAC were a demonstration that they could take their Russian territory from anyone. They lost their first 2 attempts of invading. So their leader Tesqage decided it would be a good idea to attack while the UCAC was asleep, it worked and the UCAC collapsed.
 
-The revolutions in UnionEmpire were led by (CaptainWasabi) they weren't your typical revolutions though he had little to no support from any nations, and lost every battle against UnionEmpire. Leading him to decide that his only goal was to annoy the militia of UnionEmpire. It can be debated if it worked or not.
+The revolutions in UnionEmpire were led by (CaptainWasabi) and (Rezlo) they weren't your typical revolutions though he had little to no support from any nations, and lost every battle against UnionEmpire. Leading him to decide that his only goal was to annoy the militia of UnionEmpire. It can be debated if it worked or not.
 ![UnionEmpire flag](https://github.com/Gryndrg/UnionEmpire/assets/126791122/305b3bc0-6f59-4963-af00-772d456b112a)
