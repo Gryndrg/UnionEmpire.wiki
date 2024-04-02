@@ -5,7 +5,7 @@ UnionEmpire has had too many past conflicts so we will just list the ones that h
 * Revolutions in UnionEmpire
 
 
-The Chinese invasions were the most chaotic invasion that they had attempted to pull off. They won the first invasion where they had declared war while the majority of the army was offline. We then invaded them and they won but barely. We then ran a third with a third of our army and won against the strongest nations on the server.
+The Chinese invasions were the most chaotic invasion that they had attempted to pull off. They won the first invasion where they had declared war while the majority of the army was offline. Septis the Co-Emperor of UnionEmpire then invaded them and the Chinese won but barely. We then ran a second invasion with Grynderg and Septis and third of our army and won against the strongest nations on the server.
 
 The Russian invasions on UCAC were a demonstration that they could take their Russian territory from anyone. They lost their first 2 attempts of invading. So their leader Tesqage decided it would be a good idea to attack while the UCAC was asleep, it worked and the UCAC collapsed.
 
