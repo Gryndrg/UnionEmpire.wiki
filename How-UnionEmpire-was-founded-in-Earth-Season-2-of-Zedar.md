@@ -1,2 +1,3 @@
 UnionEmpire had a rough beginning we had disbanded and joined the British within two weeks of the season, but this wasn't the end of UnionEmpire. UnionEmpire was reborn after a while of negotiating with the nation UCAC. UCAC had agreed to merge into the nation UnionEmpire once it was recreated. Sadly we couldn't continue the merger how we planned because the leader (Yoboyd) of the UCAC had disappeared. So instead UnionEmpire rallied all of the UCAC members, we got as many as we could and brought them into UnionEmpire. This is the story of how UnionEmpire was founded in Season 2 of Zedar Earth.
+
 ![download](https://github.com/Gryndrg/UnionEmpire/assets/126791122/1b50ad87-d72f-4cb5-a5bd-6c7d4be4f93a)
