@@ -1,0 +1,11 @@
+UnionEmpire has one design for every type of ship. UnionEmpire believes that a navy is required to keep our independence from other foreign super powers threatening us.
+
+* UE Dreadnought (capital ship)
+* UE Cruiser (holds a lot of tnt cannons)
+* UE Battleship (uses mainly cannons and some tnt cannons)
+* UE Aircraft carrier (Holds the UE Spitfire ect)
+* UE transport ship (transports the military, military vehicles, resources, weapons)
+* UE submarine (Is defenseless and usually is defended by a Battleship and Cruiser)
+* UE Destroyer (Has mainly tnt cannons and large cannons)
+* UE Frigate (Holds all the air defenses)
+* UE Littoral combat ship (Used for by the coastline defense, it uses tnt cannons and anti-air)
