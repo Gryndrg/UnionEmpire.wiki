@@ -1,9 +1,14 @@
 UnionEmpire has had too many past conflicts so we will just list the ones that had the most action.
 
+* HRE
+* Russia overall
 * Chinese Invasions
 * Russian Invasion on UCAC
 * Revolutions in UnionEmpire
 
+The Russian conflict overall was our longest conflict we've ever had. It started when they invaded the UCAC on [Zedar] and ended when we solved tensions on [Geopolitica].
+
+The HRE was a powerful force in Europe on the server [Geopolitica] the entire server decided they were a threat, then then subsided into Poland. Making our efforts a success.
 
 The Chinese invasions were the most chaotic invasion that they had attempted to pull off. They won the first invasion where they had declared war while the majority of the army was offline. Septis the Co-Emperor of UnionEmpire then invaded them and the Chinese won but barely. We then ran a second invasion with Grynderg and Septis and third of our army and won against pretty much the entire world and the strongest nations on the server.
 
