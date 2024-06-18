@@ -6,3 +6,5 @@ UnionEmpire has 4 based jet designs with one of them being worked on daily. Each
 * UE version of the F-15
 ![unnamed (1)](https://github.com/Gryndrg/UnionEmpire/assets/126791122/24b3dae1-6226-4743-977d-0f8ff87eb803)
 * UE version of the Hawaiian UFO bomber
+
+All designs are compatible with the Movecraft plugin, given the requirements for the craft are met accordingly in the config files.
