@@ -5,3 +5,5 @@ Zedar: Georgia/Wano
 HypeMC: Germany
 
 NikoAVSMP: Germany
+
+Adamantum: CaribbeanEmpire
