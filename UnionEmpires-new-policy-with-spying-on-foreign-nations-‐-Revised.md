@@ -1,0 +1,1 @@
+UnionEmpires revised policy with spying on nations has created the need for the UIA to not have to get get confirmation from the Emperors. This is due to the reason that we aren't spying on much and we need to start this back up a bit.
